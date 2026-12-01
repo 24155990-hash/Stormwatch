@@ -38,14 +38,17 @@ export default function CycloneMarker({ cyclone }: CycloneMarkerProps) {
   const [hovered, setHovered] = useState(false);
 
   return (
-    <AdvancedMarker
+      <AdvancedMarker
       position={{ lat: cyclone.startLat, lng: cyclone.startLon }}
       anchorPoint={AdvancedMarkerAnchorPoint.CENTER}
       zIndex={hovered ? 10 : 1}
+      clickable
+      onMouseEnter={() => {
+        setHovered(true);
+      }}
+      onMouseLeave={() => setHovered(false)}
     >
       <div
-        onMouseEnter={() => setHovered(true)}
-        onMouseLeave={() => setHovered(false)}
         style={{ position: 'relative' }}
       >
         <div
