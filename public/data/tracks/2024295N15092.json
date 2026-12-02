@@ -1,0 +1,314 @@
+[
+  {
+    "time": "2024-10-21 06:00:00",
+    "lat": 15.3,
+    "lon": 92.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-21 09:00:00",
+    "lat": 15.2,
+    "lon": 92.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-21 12:00:00",
+    "lat": 15.2,
+    "lon": 92.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-21 15:00:00",
+    "lat": 15.2,
+    "lon": 92.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-21 18:00:00",
+    "lat": 15.2,
+    "lon": 92.0,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-21 21:00:00",
+    "lat": 15.1,
+    "lon": 92.0,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-22 00:00:00",
+    "lat": 15.2,
+    "lon": 91.9,
+    "windKt": 20.0,
+    "pressureMb": 1003.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-22 03:00:00",
+    "lat": 15.2,
+    "lon": 91.8,
+    "windKt": 20.0,
+    "pressureMb": 1002.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-22 06:00:00",
+    "lat": 15.3,
+    "lon": 91.6,
+    "windKt": 25.0,
+    "pressureMb": 1000.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-22 09:00:00",
+    "lat": 15.3,
+    "lon": 91.5,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-22 12:00:00",
+    "lat": 15.4,
+    "lon": 91.4,
+    "windKt": 30.0,
+    "pressureMb": 999.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-22 15:00:00",
+    "lat": 15.5,
+    "lon": 91.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-22 18:00:00",
+    "lat": 15.6,
+    "lon": 90.7,
+    "windKt": 30.0,
+    "pressureMb": 998.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-22 21:00:00",
+    "lat": 15.8,
+    "lon": 90.3,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-23 00:00:00",
+    "lat": 16.1,
+    "lon": 89.9,
+    "windKt": 35.0,
+    "pressureMb": 997.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 03:00:00",
+    "lat": 16.4,
+    "lon": 89.6,
+    "windKt": 35.0,
+    "pressureMb": 996.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 06:00:00",
+    "lat": 16.7,
+    "lon": 89.3,
+    "windKt": 40.0,
+    "pressureMb": 995.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 09:00:00",
+    "lat": 16.9,
+    "lon": 89.1,
+    "windKt": 45.0,
+    "pressureMb": 994.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 12:00:00",
+    "lat": 17.3,
+    "lon": 89.0,
+    "windKt": 45.0,
+    "pressureMb": 992.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 15:00:00",
+    "lat": 17.6,
+    "lon": 88.8,
+    "windKt": 45.0,
+    "pressureMb": 992.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 18:00:00",
+    "lat": 18.0,
+    "lon": 88.7,
+    "windKt": 50.0,
+    "pressureMb": 990.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-23 21:00:00",
+    "lat": 18.3,
+    "lon": 88.4,
+    "windKt": 50.0,
+    "pressureMb": 990.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 00:00:00",
+    "lat": 18.7,
+    "lon": 88.2,
+    "windKt": 55.0,
+    "pressureMb": 988.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 03:00:00",
+    "lat": 19.0,
+    "lon": 88.0,
+    "windKt": 55.0,
+    "pressureMb": 988.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 06:00:00",
+    "lat": 19.3,
+    "lon": 87.8,
+    "windKt": 55.0,
+    "pressureMb": 988.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 09:00:00",
+    "lat": 19.5,
+    "lon": 87.6,
+    "windKt": 60.0,
+    "pressureMb": 986.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 12:00:00",
+    "lat": 19.8,
+    "lon": 87.5,
+    "windKt": 60.0,
+    "pressureMb": 986.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 15:00:00",
+    "lat": 20.1,
+    "lon": 87.3,
+    "windKt": 60.0,
+    "pressureMb": 986.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 18:00:00",
+    "lat": 20.5,
+    "lon": 87.1,
+    "windKt": 55.0,
+    "pressureMb": 988.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-24 21:00:00",
+    "lat": 20.7,
+    "lon": 87.0,
+    "windKt": 55.0,
+    "pressureMb": 988.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 00:00:00",
+    "lat": 20.9,
+    "lon": 86.9,
+    "windKt": 50.0,
+    "pressureMb": 990.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 03:00:00",
+    "lat": 21.1,
+    "lon": 86.8,
+    "windKt": 45.0,
+    "pressureMb": 994.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 06:00:00",
+    "lat": 21.2,
+    "lon": 86.7,
+    "windKt": 35.0,
+    "pressureMb": 997.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 09:00:00",
+    "lat": 21.3,
+    "lon": 86.6,
+    "windKt": 30.0,
+    "pressureMb": 998.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 12:00:00",
+    "lat": 21.3,
+    "lon": 86.5,
+    "windKt": 30.0,
+    "pressureMb": 999.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 15:00:00",
+    "lat": 21.3,
+    "lon": 86.4,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-25 18:00:00",
+    "lat": 21.3,
+    "lon": 86.4,
+    "windKt": 25.0,
+    "pressureMb": 1000.0,
+    "recorded": true
+  },
+  {
+    "time": "2024-10-25 21:00:00",
+    "lat": 21.2,
+    "lon": 86.5,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2024-10-26 00:00:00",
+    "lat": 21.2,
+    "lon": 86.4,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  }
+]

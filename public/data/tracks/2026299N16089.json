@@ -1,0 +1,218 @@
+[
+  {
+    "time": "2026-10-26 00:00:00",
+    "lat": 16.0,
+    "lon": 89.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-26 03:00:00",
+    "lat": 15.5,
+    "lon": 88.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-26 06:00:00",
+    "lat": 15.3,
+    "lon": 88.4,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-26 09:00:00",
+    "lat": 15.5,
+    "lon": 87.9,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-26 12:00:00",
+    "lat": 15.9,
+    "lon": 87.2,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-26 15:00:00",
+    "lat": 16.0,
+    "lon": 86.5,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-26 18:00:00",
+    "lat": 16.0,
+    "lon": 85.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-26 21:00:00",
+    "lat": 16.0,
+    "lon": 85.3,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-27 00:00:00",
+    "lat": 16.0,
+    "lon": 84.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-27 03:00:00",
+    "lat": 16.1,
+    "lon": 84.3,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-27 06:00:00",
+    "lat": 16.2,
+    "lon": 83.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-27 09:00:00",
+    "lat": 16.3,
+    "lon": 83.3,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-27 12:00:00",
+    "lat": 16.3,
+    "lon": 82.7,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-27 15:00:00",
+    "lat": 16.4,
+    "lon": 82.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-27 18:00:00",
+    "lat": 16.4,
+    "lon": 81.6,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-27 21:00:00",
+    "lat": 16.4,
+    "lon": 81.4,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-28 00:00:00",
+    "lat": 16.4,
+    "lon": 81.4,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-28 03:00:00",
+    "lat": 16.4,
+    "lon": 81.6,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-28 06:00:00",
+    "lat": 16.4,
+    "lon": 81.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-28 09:00:00",
+    "lat": 16.6,
+    "lon": 81.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-28 12:00:00",
+    "lat": 17.0,
+    "lon": 81.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-28 15:00:00",
+    "lat": 17.4,
+    "lon": 81.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-28 18:00:00",
+    "lat": 17.9,
+    "lon": 81.8,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-28 21:00:00",
+    "lat": 18.4,
+    "lon": 81.9,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-29 00:00:00",
+    "lat": 19.0,
+    "lon": 81.9,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  },
+  {
+    "time": "2026-10-29 03:00:00",
+    "lat": 19.5,
+    "lon": 82.0,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": false
+  },
+  {
+    "time": "2026-10-29 06:00:00",
+    "lat": 20.1,
+    "lon": 82.1,
+    "windKt": null,
+    "pressureMb": null,
+    "recorded": true
+  }
+]

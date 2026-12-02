@@ -4,68 +4,48 @@ import {
   AdvancedMarkerAnchorPoint,
 } from '@vis.gl/react-google-maps';
 import type { CycloneSummary } from '../../types/cyclone';
-
-const KT_TO_KMH = 1.852;
-
-function formatWind(kt: number | null): string {
-  if (kt === null) return 'Not available';
-  return `${kt} kt (${Math.round(kt * KT_TO_KMH)} km/h)`;
-}
-
-function formatPressure(mb: number | null): string {
-  if (mb === null) return 'Not available';
-  return `${mb} mb`;
-}
-
-function formatDate(time: string): string {
-  // Our times look like "2019-04-25 18:00:00" and are in UTC.
-  const date = new Date(time.replace(' ', 'T') + 'Z');
-  return (
-    date.toLocaleDateString('en-GB', {
-      day: 'numeric',
-      month: 'short',
-      year: 'numeric',
-      timeZone: 'UTC',
-    }) + ' (UTC)'
-  );
-}
+import { formatDate, formatPressure, formatWind } from '../../utils/format';
 
 interface CycloneMarkerProps {
   cyclone: CycloneSummary;
+  selected: boolean;
+  onSelect: (id: string) => void;
 }
 
-export default function CycloneMarker({ cyclone }: CycloneMarkerProps) {
+export default function CycloneMarker({
+  cyclone,
+  selected,
+  onSelect,
+}: CycloneMarkerProps) {
   const [hovered, setHovered] = useState(false);
 
   return (
-      <AdvancedMarker
+    <AdvancedMarker
       position={{ lat: cyclone.startLat, lng: cyclone.startLon }}
       anchorPoint={AdvancedMarkerAnchorPoint.CENTER}
-      zIndex={hovered ? 10 : 1}
+      zIndex={hovered ? 30 : selected ? 10 : 1}
       clickable
-      onMouseEnter={() => {
-        setHovered(true);
-      }}
+      onClick={() => onSelect(cyclone.id)}
+      onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      <div
-        style={{ position: 'relative' }}
-      >
+      <div style={{ position: 'relative' }}>
         <div
           style={{
-            width: 16,
-            height: 16,
+            width: selected ? 20 : 16,
+            height: selected ? 20 : 16,
             borderRadius: '50%',
-            background: '#d93025',
+            background: selected ? '#b31412' : '#d93025',
             border: '2px solid white',
             boxShadow: '0 1px 4px rgba(0,0,0,0.4)',
+            cursor: 'pointer',
           }}
         />
         {hovered && (
           <div
             style={{
               position: 'absolute',
-              bottom: 24,
+              bottom: 28,
               left: '50%',
               transform: 'translateX(-50%)',
               width: 220,
@@ -89,6 +69,9 @@ export default function CycloneMarker({ cyclone }: CycloneMarkerProps) {
                 Provisional data, still under quality check
               </div>
             )}
+            <div style={{ color: '#5f6368', marginTop: 4 }}>
+              Click to show the track
+            </div>
           </div>
         )}
       </div>
