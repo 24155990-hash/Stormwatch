@@ -94,3 +94,11 @@ src/utils/          formatting helpers
 ## Acknowledgements
 
 Inspired by Traversy Media's tutorial "Build a Wildfire Tracker With React & NASA API". Cyclone data from NOAA NCEI (IBTrACS).
+
+## Screenshots
+
+![All 8 cyclones on the map](docs/screenshots/Overview.png)
+
+![Fani's track, with the details panel](docs/screenshots/fani-track.png)
+
+![Hover card on a track point](docs/screenshots/point-hover.png)
